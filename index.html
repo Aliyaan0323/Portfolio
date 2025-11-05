@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <!-- Google Font Effect -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Rancho&effect=shadow-multiple|3d-float">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo font-effect-3d-float"><i>MyPortfolio</i></div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+      <label for="menu-toggle" class="menu-icon">☰</label>
+
+      <ul id="menuList">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#summary">Summary</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="intro">
+    <div class="intro-text">
+      <h1 class="font-effect-3d-float">Hello, I'm <span>Aliyaan</span></h1>
+      <p>Aspiring Web Developer & Sofware Engineer</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <img src="Mypic.HEIC" alt="profile" class="intro-img">
+  </section>
+
+  <section id="summary" class="about">
+    <h1><b>Summary</b></h1>
+    <p>
+      I am a motivated Software Engineering student with hands-on experience in front-end development, C# desktop applications, and Python automation. I enjoy building clean user interfaces, solving real-world problems through code, and continuously exploring new technologies. With strong communication, teamwork, and adaptability skills gained from both academic and professional environments, I aim to grow as a versatile developer and contribute to impactful tech solutions.
+    </p>
+  </section>
+
+  <section id="education" class="about">
+    <h2>Education</h2>
+
+    <div class="edu-container">
+
+      <div class="edu-card">
+        <b>Bachelors in Software Engineering</b><br>
+        Sindh Madressa Tul Islam University<br>
+        <span class="small">01/2023 — Karachi</span><br>
+        Major: Software Engineering
+      </div>
+
+      <div class="edu-card">
+        <b>Front-End Web Development</b><br>
+        Aptech Learning Pakistan<br>
+        <span class="small">01/2022 — 01/2023 — Karachi</span><br>
+        Major: Front-end Development
+      </div>
+
+      <div class="edu-card">
+        <b>DAE in Electronics Technology</b><br>
+        Aligarh Institute of Technology<br>
+        <span class="small">01/2019 — 01/2022 — Karachi</span><br>
+        Major: Electronics Technology
+      </div>
+
+      <div class="edu-card">
+        <b>Computer Science</b><br>
+        New Progressive Public School<br>
+        <span class="small">01/2009 — 01/2019 — Karachi</span><br>
+        Major: Computer Science
+      </div>
+
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Certifications</h2>
+
+    <div class="edu-container">
+
+      <div class="edu-card">
+        <b>Front-End Web Developer Certification</b><br>
+        Aptech Learning Pakistan<br>
+        <span class="small">2022 - 2023</span>
+      </div>
+
+      <div class="edu-card">
+        <b>2nd Position in FYP (DAE)</b><br>
+        Aligarh Institute of Technology<br>
+        <span class="small">2022</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-box">
+        <h3>Soft Skills</h3>
+        <p>
+          Adaptability<br>
+          Teamwork<br>
+          Collaboration<br>
+          Active Listening<br>
+          Communication
+        </p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Programming & Web</h3>
+        <p>
+          HTML5<br>
+          CSS3<br>
+          JavaScript<br>
+          Bootstrap<br>
+          Python
+        </p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Tools & Tech</h3>
+        <p>
+          MS SQL Server<br>
+          C# Basics<br>
+          MS Office
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+  
+    <div class="project-box">
+      <img src="CRUD.jpg" alt="C# CRUD App">
+      <h3>C# CRUD System</h3>
+      <p>Desktop CRUD system using C# & MS SQL (Windows Forms).</p>
+    </div>
+  
+    <div class="project-box">
+      <img src="Clone.png" alt="Brand Clones">
+      <h3>Website Clones</h3>
+      <p>Cloned UIs of brands like KFC & Olympics using HTML, CSS, Bootstrap.</p>
+    </div>
+  
+    <div class="project-box">
+      <img src="webscrap.jpeg" alt="Python Scraper">
+      <h3>Urdu Poetry Scraper</h3>
+      <p>Scraped & processed 15k+ Urdu poetry lines using Python.</p>
+    </div>
+  
+    <div class="project-box">
+      <img src="portfolio.png" alt="Portfolio">
+      <h3>Portfolio Website</h3>
+      <p>This responsive portfolio built with pure HTML & CSS.</p>
+    </div>
+  
+    <div class="project-box">
+      <img src="sales.jpg" alt="Sales Internship">
+      <h3>Sales Internship</h3>
+      <p>3-month sales executive experience — communication & client handling.</p>
+    </div>
+  </section>
+  
+ 
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn-contact">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>2025 My Portfolio | Made with HTML & CSS by Aliyaan</p>
+  </footer>
+
+</body>
+
+</html>
